@@ -1,0 +1,3 @@
+/Users/prashantthakur/Desktop/opencv/build/CMakeFiles/MyProject.dir
+/Users/prashantthakur/Desktop/opencv/build/CMakeFiles/edit_cache.dir
+/Users/prashantthakur/Desktop/opencv/build/CMakeFiles/rebuild_cache.dir
